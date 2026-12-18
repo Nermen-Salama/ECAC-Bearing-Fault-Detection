@@ -169,6 +169,8 @@ The seed-1 clean row of Table 2 should come out as 105 of 138 faulty records det
 ## License and citation
 
 The code is released under the license in `LICENSE`. If you use it, please cite the paper and this deposit (`CITATION.cff`).
+This repository does not contain the raw data.
+Data sources: see DATA_AVAILABILITY.md
 
 Corresponding author: Nermen Salama, nermen.salama@h-eng.helwan.edu.eg
 
